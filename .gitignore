@@ -2,3 +2,5 @@
 downloads/
 midi/
 .env
+
+.DS_Store
