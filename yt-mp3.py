@@ -1,18 +1,19 @@
 
 import yt_dlp
 import os
-import shutil
+from dotenv import load_dotenv
+
+load_dotenv()
 
 DOWNLOAD_DIR = "downloads"
-
 os.makedirs(DOWNLOAD_DIR, exist_ok=True)
 
-url = "https://www.youtube.com/watch?v=MSOa-svN224"
+url = os.getenv("URL")
 
 ydl_opts = {
     "format": "bestaudio/best",
     "outtmpl": f"{DOWNLOAD_DIR}/%(title)s.%(ext)s",
-    'ffmpeg_location': '/opt/homebrew/bin/ffmpeg',
+    'ffmpeg_location': os.getenv("FFMPEG"),
     
     "writethumbnail": True,
 
