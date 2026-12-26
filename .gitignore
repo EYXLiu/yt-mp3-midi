@@ -1,6 +1,7 @@
 .venv
 downloads/
 midi/
+xml/
 .env
 
 .DS_Store
